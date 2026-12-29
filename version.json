@@ -1,9 +1,9 @@
 {
-  "versionCode": 133,
-  "version": "133",
+  "versionCode": 134,
+  "version": "134",
   "label": "الإصدار 3.0",
-  "sha256": "5c09f44694aba64480f1c1eb6212147939f2c01f857e4556b6bd9777a7160017",
+  "sha256": "05b793c3e95af37df42268bab11766aed98ba3346303ad744beb5ed3c6cce4e8",
   "mandatory": false,
-  "notes": "قائمة المنشدين في التواشيح صارت طولية.\nرسالة جديدة في زر مشاركة التطبيق.",
+  "notes": "زر جديد للدعم والاقتراحات في الإعدادات.\nقائمة المنشدين في التواشيح صارت طولية.",
   "url": "https://raw.githubusercontent.com/sayed6385-web/sidra-update/main/SidratAlMuntaha.apk"
 }
