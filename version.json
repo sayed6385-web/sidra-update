@@ -1,0 +1,9 @@
+{
+  "versionCode": 131,
+  "version": "131",
+  "label": "الإصدار 3.0",
+  "sha256": "ddced41d28513f91d7056d3c3fcd73d43fc64204b9c11d4f5c45abf9f871d8a3",
+  "mandatory": false,
+  "notes": "إصلاح ألوان مواقيت الصلاة.\nتنبيه بالتحديث عند فتح التطبيق.",
+  "url": "https://raw.githubusercontent.com/sayed6385-web/sidra-update/main/SidratAlMuntaha.apk"
+}
