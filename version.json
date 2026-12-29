@@ -1,9 +1,9 @@
 {
-  "versionCode": 131,
-  "version": "131",
+  "versionCode": 132,
+  "version": "132",
   "label": "الإصدار 3.0",
-  "sha256": "ddced41d28513f91d7056d3c3fcd73d43fc64204b9c11d4f5c45abf9f871d8a3",
+  "sha256": "c1b94d1ff376311e10ec6bd87429828eda62f58e0046840929dab4e3e8c53010",
   "mandatory": false,
-  "notes": "إصلاح ألوان مواقيت الصلاة.\nتنبيه بالتحديث عند فتح التطبيق.",
+  "notes": "قائمة المنشدين في التواشيح صارت طولية.",
   "url": "https://raw.githubusercontent.com/sayed6385-web/sidra-update/main/SidratAlMuntaha.apk"
 }
